@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">pr16_2_v7_Yanitzki</string>
+    <string name="sort">Сортировка</string>
+    <string name="sortDef">Сортировка: по умолчанию</string>
+</resources>
